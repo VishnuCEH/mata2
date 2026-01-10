@@ -1,6 +1,6 @@
 <div align="center">
 
-![Metasploit Framework](C:/Users/VICTUS/.gemini/antigravity/brain/48882dce-86dd-47cf-944d-cd219dcd4f63/metasploit_logo_1768041120888.png)
+![Metasploit Framework](metasploit_logo.png)
 
 # Metasploitable2 Penetration Testing Suite
 
@@ -584,7 +584,7 @@ damage caused by this program.
 
 For questions, issues, or improvements:
 
-- **Author**: Authorized Penetration Tester
+- **Author**: Mr. Balakavi
 - **Target Environment**: Metasploitable2 Lab
 - **Last Updated**: January 10, 2026
 
