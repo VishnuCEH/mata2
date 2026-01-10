@@ -1,0 +1,29 @@
+# Nmap 7.98 scan initiated Sat Jan 10 04:10:18 2026 as: /usr/lib/nmap/nmap --privileged --script=http-title,http-headers,http-methods,http-enum,http-robots.txt,http-shellshock -p 80,443,8080 -oN /home/kali/pentest-metasploitable2/recon/nmap_http.txt 192.168.81.129
+Nmap scan report for 192.168.81.129
+Host is up (0.00037s latency).
+
+PORT     STATE    SERVICE
+80/tcp   open     http
+| http-methods: 
+|_  Supported Methods: GET HEAD POST OPTIONS
+| http-headers: 
+|   Date: Sat, 10 Jan 2026 09:10:26 GMT
+|   Server: Apache/2.2.8 (Ubuntu) DAV/2
+|   X-Powered-By: PHP/5.2.4-2ubuntu5.10
+|   Connection: close
+|   Content-Type: text/html
+|   
+|_  (Request type: HEAD)
+|_http-title: Metasploitable2 - Linux
+| http-enum: 
+|   /tikiwiki/: Tikiwiki
+|   /test/: Test page
+|   /phpinfo.php: Possible information file
+|   /phpMyAdmin/: phpMyAdmin
+|   /doc/: Potentially interesting directory w/ listing on 'apache/2.2.8 (ubuntu) dav/2'
+|   /icons/: Potentially interesting folder w/ directory listing
+|_  /index/: Potentially interesting folder
+443/tcp  filtered https
+8080/tcp filtered http-proxy
+
+# Nmap done at Sat Jan 10 04:10:21 2026 -- 1 IP address (1 host up) scanned in 3.12 seconds

@@ -1,0 +1,26 @@
+# Known Metasploitable2 Vulnerabilities Database
+# Format: PORT|SERVICE|VULNERABILITY|CVE|SEVERITY|EXPLOIT_MODULE
+
+21|vsftpd 2.3.4|Backdoor Command Execution|CVE-2011-2523|CRITICAL|exploit/unix/ftp/vsftpd_234_backdoor
+22|OpenSSH|Weak SSH Keys (if applicable)|N/A|MEDIUM|auxiliary/scanner/ssh/ssh_login
+23|telnet|Weak/Default Credentials|N/A|HIGH|auxiliary/scanner/telnet/telnet_login
+25|Postfix smtpd|Open Relay (potential)|N/A|MEDIUM|auxiliary/scanner/smtp/smtp_relay
+80|Apache httpd|Multiple Web Vulnerabilities|Various|HIGH|Various
+111|rpcbind|RPC Service Enumeration|N/A|LOW|auxiliary/scanner/misc/sunrpc_portmapper
+139|Samba smbd|Usermap Script RCE|CVE-2007-2447|CRITICAL|exploit/multi/samba/usermap_script
+445|Samba smbd|Usermap Script RCE|CVE-2007-2447|CRITICAL|exploit/multi/samba/usermap_script
+512|rexecd|R-Services (rexec)|N/A|HIGH|auxiliary/scanner/rservices/rexec_login
+513|rlogind|R-Services (rlogin)|N/A|HIGH|auxiliary/scanner/rservices/rlogin_login
+514|rshd|R-Services (rsh)|N/A|HIGH|exploit/unix/rservices/rsh_login
+1099|java-rmi|Java RMI Registry|N/A|HIGH|exploit/multi/misc/java_rmi_server
+1524|bindshell|Ingreslock Backdoor|N/A|CRITICAL|Direct netcat connection
+2049|nfs|NFS Shares Accessible|N/A|HIGH|auxiliary/scanner/nfs/nfsmount
+2121|ProFTPD|ProFTPD Default Install|N/A|MEDIUM|auxiliary/scanner/ftp/ftp_login
+3306|MySQL|MySQL Weak Auth|N/A|HIGH|auxiliary/scanner/mysql/mysql_login
+3632|distccd|DistCC Daemon RCE|CVE-2004-2687|CRITICAL|exploit/unix/misc/distcc_exec
+5432|PostgreSQL|PostgreSQL Weak Auth|N/A|HIGH|auxiliary/scanner/postgres/postgres_login
+5900|VNC|VNC Password Authentication|N/A|MEDIUM|auxiliary/scanner/vnc/vnc_login
+6000|X11|X11 Open Access|N/A|HIGH|Direct X11 connection
+6667|UnrealIRCd|Backdoor Command Execution|CVE-2010-2075|CRITICAL|exploit/unix/irc/unreal_ircd_3281_backdoor
+8009|ajp13|Apache Tomcat AJP|N/A|MEDIUM|auxiliary/admin/http/tomcat_administration
+8180|Apache Tomcat|Tomcat Manager Default Creds|N/A|HIGH|exploit/multi/http/tomcat_mgr_upload

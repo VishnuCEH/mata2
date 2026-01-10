@@ -1,0 +1,8 @@
+# Nmap 7.98 scan initiated Sat Jan 10 04:10:40 2026 as: /usr/lib/nmap/nmap --privileged --script=pgsql-brute -p 5432 -oN /home/kali/pentest-metasploitable2/recon/nmap_pgsql.txt 192.168.81.129
+Nmap scan report for 192.168.81.129
+Host is up (0.0021s latency).
+
+PORT     STATE SERVICE
+5432/tcp open  postgresql
+
+# Nmap done at Sat Jan 10 04:20:41 2026 -- 1 IP address (1 host up) scanned in 600.14 seconds

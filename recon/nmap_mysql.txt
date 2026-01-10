@@ -1,0 +1,21 @@
+# Nmap 7.98 scan initiated Sat Jan 10 04:10:28 2026 as: /usr/lib/nmap/nmap --privileged --script=mysql-info,mysql-enum,mysql-empty-password,mysql-vuln-cve2012-2122 -p 3306 -oN /home/kali/pentest-metasploitable2/recon/nmap_mysql.txt 192.168.81.129
+Nmap scan report for 192.168.81.129
+Host is up (0.00066s latency).
+
+PORT     STATE SERVICE
+3306/tcp open  mysql
+| mysql-empty-password: 
+|_  root account has empty password
+| mysql-info: 
+|   Protocol: 10
+|   Version: 5.0.51a-3ubuntu5
+|   Thread ID: 1724
+|   Capabilities flags: 43564
+|   Some Capabilities: Support41Auth, SupportsTransactions, SupportsCompression, LongColumnFlag, ConnectWithDatabase, SwitchToSSLAfterHandshake, Speaks41ProtocolNew
+|   Status: Autocommit
+|_  Salt: ,Gb7+psse!p5T'c>LDQH
+| mysql-enum: 
+|   Accounts: No valid accounts found
+|_  Statistics: Performed 10 guesses in 1 seconds, average tps: 10.0
+
+# Nmap done at Sat Jan 10 04:10:40 2026 -- 1 IP address (1 host up) scanned in 12.03 seconds

@@ -1,0 +1,20 @@
+# Nmap 7.98 scan initiated Sat Jan 10 04:20:41 2026 as: /usr/lib/nmap/nmap --privileged --script=irc-info,irc-unrealircd-backdoor -p 6667 -oN /home/kali/pentest-metasploitable2/recon/nmap_irc.txt 192.168.81.129
+Nmap scan report for 192.168.81.129
+Host is up (0.00066s latency).
+
+PORT     STATE SERVICE
+6667/tcp open  irc
+| irc-info: 
+|   users: 1
+|   servers: 1
+|   lusers: 1
+|   lservers: 0
+|   server: irc.Metasploitable.LAN
+|   version: Unreal3.2.8.1. irc.Metasploitable.LAN 
+|   uptime: 0 days, 0:54:46
+|   source ident: nmap
+|   source host: 5B523E57.EB1BB731.FFFA6D49.IP
+|_  error: Closing Link: zgqprbtft[192.168.81.1] (Quit: zgqprbtft)
+|_irc-unrealircd-backdoor: Looks like trojaned version of unrealircd. See http://seclists.org/fulldisclosure/2010/Jun/277
+
+# Nmap done at Sat Jan 10 04:20:50 2026 -- 1 IP address (1 host up) scanned in 9.71 seconds
