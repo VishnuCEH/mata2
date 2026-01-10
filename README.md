@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="metasploit_logo.png" alt="Metasploit Framework" width="400"/>
+<img src="metasploit-logo.png" alt="Metasploit Framework" width="400"/>
 
 # Metasploitable2 Penetration Testing Suite
 
